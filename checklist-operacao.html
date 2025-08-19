@@ -1,0 +1,42 @@
+
+<!DOCTYPE html><html lang="pt-BR"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checklist - Operação</title>
+<link rel="stylesheet" href="assets/styles.css">
+<script src="assets/app.js"></script>
+</head><body>
+
+<div class="header">
+  <div class="title">Checklist de Mobilização (Operação)</div>
+  <div class="nav">
+    <a href="home.html">Home</a>
+    <a href="agenda.html">Agenda</a>
+    <a href="contratos.html">Contratos</a>
+    <a href="checklist-operacao.html">Checklist</a>
+    <a href="mapa.html">Mapa</a>
+    <a href="recados.html">Recados</a>
+    <a href="suporte.html">Suporte</a>
+  </div>
+</div>
+
+<div class="container">
+  <div class="card">
+    <label class="label">Rota liberada?</label>
+    <select class="input"><option>Sim</option><option>Não</option></select>
+    <label class="label">Combustível suficiente?</label>
+    <select class="input"><option>Sim</option><option>Não</option></select>
+    <label class="label">Equipe completa e EPI?</label>
+    <select class="input"><option>Sim</option><option>Não</option></select>
+    <label class="label">Documentação ok?</label>
+    <select class="input"><option>Sim</option><option>Não</option></select>
+    <label class="label">Evidências (foto)</label>
+    <input class="input" type="file" accept="image/*">
+    <label class="label">Observações</label>
+    <textarea class="input" placeholder="Registre pontos de atenção"></textarea>
+    <div style="margin-top:12px">
+      <a class="btn success" href="#" onclick="toast('Checklist enviado (simulado)')">Enviar</a>
+      <a class="btn secondary" href="home.html">Voltar</a>
+    </div>
+  </div>
+</div>
+</body></html>

@@ -1,0 +1,54 @@
+
+<!DOCTYPE html><html lang="pt-BR"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mapa / Localização</title>
+<link rel="stylesheet" href="assets/styles.css">
+<script src="assets/app.js"></script>
+</head><body>
+
+<div class="header">
+  <div class="title">Mapa de Operações</div>
+  <div class="nav">
+    <a href="home.html">Home</a>
+    <a href="agenda.html">Agenda</a>
+    <a href="contratos.html">Contratos</a>
+    <a href="checklist-operacao.html">Checklist</a>
+    <a href="mapa.html">Mapa</a>
+    <a href="recados.html">Recados</a>
+    <a href="suporte.html">Suporte</a>
+  </div>
+</div>
+
+<div class="container">
+  <div class="row">
+    <div class="card" style="flex:1 1 260px">
+      <h3>Filtros</h3>
+      <div class="row">
+        <span class="badge">Inspeção</span>
+        <span class="badge">Transporte</span>
+        <span class="badge warn">Alerta/Risco</span>
+        <span class="badge">Difícil acesso</span>
+        <span class="badge">Manutenção</span>
+        <span class="badge">Tempo intenso</span>
+      </div>
+      <hr/>
+      <p class="small">Selecione um ponto no mapa para ver detalhes e equipe responsável.</p>
+    </div>
+    <div class="card" style="flex:2 1 420px">
+      <div class="map">Mapa interativo (simulado)</div>
+      <div class="row" style="margin-top:12px">
+        <div class="card" style="flex:1">
+          <strong>Mutuca – Avaliação Técnica</strong><br>
+          <span class="small">Equipe: Ana, João, Pedro</span><br>
+          <a class="btn" href="tarefa-deslocamento.html">Iniciar rota</a>
+        </div>
+        <div class="card" style="flex:1">
+          <strong>Área 17 – Inspeção</strong><br>
+          <span class="small">Equipe: Carla, Bruno</span><br>
+          <a class="btn" href="tarefa-deslocamento.html">Iniciar rota</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</body></html>

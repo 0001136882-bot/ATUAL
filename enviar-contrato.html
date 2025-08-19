@@ -1,0 +1,55 @@
+
+<!DOCTYPE html><html lang="pt-BR"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enviar Contrato</title>
+<link rel="stylesheet" href="assets/styles.css">
+<script src="assets/app.js"></script>
+</head><body>
+
+<div class="header">
+  <div class="title">Enviar novo contrato</div>
+  <div class="nav">
+    <a href="home.html">Home</a>
+    <a href="agenda.html">Agenda</a>
+    <a href="contratos.html">Contratos</a>
+    <a href="checklist-operacao.html">Checklist</a>
+    <a href="mapa.html">Mapa</a>
+    <a href="recados.html">Recados</a>
+    <a href="suporte.html">Suporte</a>
+  </div>
+</div>
+
+<div class="container">
+  <div class="card">
+    <div class="row">
+      <div style="flex:1 1 320px">
+        <label class="label">Nome</label>
+        <input class="input" placeholder="Nome do responsável">
+        <label class="label">CPF/CNPJ</label>
+        <input class="input" placeholder="000.000.000-00">
+        <label class="label">E-mail</label>
+        <input class="input" placeholder="contato@cliente.com">
+        <label class="label">Tipo de contrato</label>
+        <input class="input" placeholder="Sondagem RC Drilling">
+        <label class="label">Descrição</label>
+        <textarea class="input" placeholder="Resumo, escopo, prazos..."></textarea>
+        <label class="label">Arquivo (PDF)</label>
+        <input class="input" type="file" accept="application/pdf">
+        <div style="margin-top:12px">
+          <a class="btn success" href="#" onclick="toast('Contrato enviado (simulado)')">Enviar</a>
+          <a class="btn secondary" href="contratos.html">Voltar</a>
+        </div>
+      </div>
+      <div style="flex:1 1 320px">
+        <h4>Pré-visualização</h4>
+        <div class="card">
+          <p><strong>Cláusula 1.</strong> Objeto do contrato</p>
+          <p><strong>Cláusula 2.</strong> Prazos e condições</p>
+          <p><strong>Cláusula 3.</strong> Segurança e Meio Ambiente</p>
+          <p class="small">Exemplo ilustrativo para protótipo escolar.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</body></html>

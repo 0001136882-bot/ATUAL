@@ -1,0 +1,43 @@
+
+<!DOCTYPE html><html lang="pt-BR"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agenda</title>
+<link rel="stylesheet" href="assets/styles.css">
+<script src="assets/app.js"></script>
+</head><body>
+
+<div class="header">
+  <div class="title">Agenda Diária</div>
+  <div class="nav">
+    <a href="home.html">Home</a>
+    <a href="agenda.html">Agenda</a>
+    <a href="contratos.html">Contratos</a>
+    <a href="checklist-operacao.html">Checklist</a>
+    <a href="mapa.html">Mapa</a>
+    <a href="recados.html">Recados</a>
+    <a href="suporte.html">Suporte</a>
+  </div>
+</div>
+
+<div class="container">
+  <div class="row">
+    <div class="card" style="flex:1 1 320px">
+      <h3>Hoje</h3>
+      <ul>
+        <li>07:00 — Bater ponto <a class="badge ok" href="#" onclick="toast('Ponto registrado (simulado)')">Registrar</a></li>
+        <li>08:00 — Deslocar sonda <a class="badge" href="tarefa-deslocamento.html">Abrir rota</a></li>
+        <li>10:00 — Entrega de EPI</li>
+        <li>16:00 — Bater ponto de saída <a class="badge ok" href="#" onclick="toast('Ponto de saída (simulado)')">Registrar</a></li>
+      </ul>
+    </div>
+    <div class="card" style="flex:1 1 320px">
+      <h3>Amanhã</h3>
+      <ul>
+        <li>07:00 — Ponto</li>
+        <li>08:30 — Inspeção área de risco</li>
+        <li>14:00 — Manutenção preventiva</li>
+      </ul>
+    </div>
+  </div>
+</div>
+</body></html>

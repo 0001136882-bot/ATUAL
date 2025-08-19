@@ -1,0 +1,40 @@
+
+<!DOCTYPE html><html lang="pt-BR"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checklist - Pós-Operação</title>
+<link rel="stylesheet" href="assets/styles.css">
+<script src="assets/app.js"></script>
+</head><body>
+
+<div class="header">
+  <div class="title">Checklist de Pós-Operação</div>
+  <div class="nav">
+    <a href="home.html">Home</a>
+    <a href="agenda.html">Agenda</a>
+    <a href="contratos.html">Contratos</a>
+    <a href="checklist-operacao.html">Checklist</a>
+    <a href="mapa.html">Mapa</a>
+    <a href="recados.html">Recados</a>
+    <a href="suporte.html">Suporte</a>
+  </div>
+</div>
+
+<div class="container">
+  <div class="card">
+    <label class="label">Lubrificação realizada?</label>
+    <select class="input"><option>Sim</option><option>Não</option></select>
+    <label class="label">Ferramentas conferidas?</label>
+    <select class="input"><option>Sim</option><option>Não</option></select>
+    <label class="label">Relatório preenchido?</label>
+    <select class="input"><option>Sim</option><option>Não</option></select>
+    <label class="label">Materiais recolhidos?</label>
+    <select class="input"><option>Sim</option><option>Não</option></select>
+    <label class="label">Falhas/problemas observados</label>
+    <textarea class="input" placeholder="Descreva o ocorrido"></textarea>
+    <div style="margin-top:12px">
+      <a class="btn success" href="#" onclick="toast('Checklist enviado (simulado)')">Enviar</a>
+      <a class="btn secondary" href="home.html">Voltar</a>
+    </div>
+  </div>
+</div>
+</body></html>

@@ -1,0 +1,27 @@
+
+<!DOCTYPE html><html lang="pt-BR"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login - Protótipo Sondagem</title>
+<link rel="stylesheet" href="assets/styles.css">
+<script src="assets/app.js"></script>
+</head><body>
+<div class="container" style="max-width:520px">
+  <div class="card">
+    <h2>Entrar</h2>
+    <p class="small">Acesse com seu e-mail corporativo</p>
+    <label class="label">E-mail</label>
+    <input class="input" id="email" placeholder="nome@empresa.com">
+    <label class="label">Senha</label>
+    <input class="input" id="senha" type="password" placeholder="••••••••">
+    <div class="row" style="justify-content:space-between;align-items:center">
+      <span class="small"><input type="checkbox" id="keep"> Manter conectado</span>
+      <a class="small" href="#" onclick="toast('Fluxo escolar: redefinição simulada')">Esqueci minha senha</a>
+    </div>
+    <div style="margin-top:12px;display:flex;gap:8px;justify-content:flex-end">
+      <a class="btn secondary" href="#" onclick="document.getElementById('email').value='tecnico@geosedna.com';document.getElementById('senha').value='123456'">Autopreencher</a>
+      <a class="btn" href="home.html">Entrar</a>
+    </div>
+  </div>
+  <footer>Protótipo escolar • GEOSEDNA • Mobilização & Logística</footer>
+</div>
+</body></html>
